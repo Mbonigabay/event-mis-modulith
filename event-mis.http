@@ -1,0 +1,30 @@
+### Create a new event
+POST http://localhost:8080/api/events
+Content-Type: application/json
+
+{
+  "name": "Spring Modulith Workshop",
+  "description": "A hands-on workshop to learn Spring Modulith.",
+  "eventDate": "2025-09-25T10:00:00"
+}
+
+### Get all events
+GET http://localhost:8080/api/events
+Accept: application/json
+
+### Get a single event by ID (replace with a real ID)
+GET http://localhost:8080/api/events/20e3a6a1-a7b2-4d2d-8b09-0d2975877f24
+Accept: application/json
+
+### Update an existing event (replace with a real ID)
+PUT http://localhost:8080/api/events/20e3a6a1-a7b2-4d2d-8b09-0d2975877f24
+Content-Type: application/json
+
+{
+  "name": "Updated Spring Modulith Workshop",
+  "description": "An updated description of the hands-on workshop.",
+  "eventDate": "2025-09-25T14:00:00"
+}
+
+### Delete an event by ID (replace with a real ID)
+DELETE http://localhost:8080/api/events/20e3a6a1-a7b2-4d2d-8b09-0d2975877f24
